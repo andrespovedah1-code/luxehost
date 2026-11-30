@@ -8,8 +8,12 @@
   <meta property="og:title" content="Services | LuxeHost Experience">
   <meta property="og:description" content="Villas, chefs, drivers, dining, nightlife, festivals, tours and outings in Medellín, booked by one host on WhatsApp.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://andrespovedah1-code.github.io/luxehost/media/fit/svc-hero-1920.webp">
   <meta property="og:url" content="https://andrespovedah1-code.github.io/luxehost/services/">
+  <meta property="og:image" content="https://andrespovedah1-code.github.io/luxehost/media/og/og-services.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="LuxeHost Experience">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://andrespovedah1-code.github.io/luxehost/services/">
   <meta property="og:locale" content="en">
   <meta name="theme-color" content="#0B0B0B">
@@ -1081,6 +1085,13 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
 @media (prefers-reduced-motion: reduce) {
   .js .svc-panel.is-active { animation: none; }
 }
+
+/* Form delivery: status and privacy lines under the buttons */
+.form-status { margin-top: 13px; color: var(--oro-claro); font-size: 15px; line-height: 1.5; }
+.form-legal { margin-top: 13px; color: var(--plata); font-size: 14px; line-height: 1.5; }
+.form-legal a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.form-legal a:hover { color: var(--hueso); }
+.plan-form .send[disabled], .subscribe .send[disabled] { opacity: .6; pointer-events: none; }
 </style>
 </head>
 <body id="top">
@@ -1184,7 +1195,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="stay-1-t" data-i18n="sv2.cityvilla.t">City villas</h3>
                     <p data-i18n="sv2.cityvilla.p">Private homes in El Poblado, with pools and views.</p>
-                    <a class="svc-more" href="../services/city-villas/" aria-describedby="stay-1-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.cityvilla.t" aria-describedby="stay-1-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.06s">
@@ -1192,7 +1203,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="stay-2-t" data-i18n="sv2.countryvilla.t">Countryside villas</h3>
                     <p data-i18n="sv2.countryvilla.p">Fincas with pools and gardens in the green hills.</p>
-                    <a class="svc-more" href="../services/countryside-villas/" aria-describedby="stay-2-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.countryvilla.t" aria-describedby="stay-2-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.12s">
@@ -1200,7 +1211,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="stay-3-t" data-i18n="sv2.apartment.t">Luxury apartments</h3>
                     <p data-i18n="sv2.apartment.p">Penthouses and high floors with city views.</p>
-                    <a class="svc-more" href="../services/luxury-apartments/" aria-describedby="stay-3-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.apartment.t" aria-describedby="stay-3-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.18s">
@@ -1208,7 +1219,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="stay-4-t" data-i18n="v4.svc.chef">Private chef &amp; catering</h3>
                     <p data-i18n="sv2.chef.p">Tasting menus and asados, cooked at your villa.</p>
-                    <a class="svc-more" href="../services/private-chef/" aria-describedby="stay-4-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="v4.svc.chef" aria-describedby="stay-4-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:0s">
@@ -1216,7 +1227,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="stay-5-t" data-i18n="sv2.residence.t">In-residence services</h3>
                     <p data-i18n="sv2.residence.p">Housekeeping, massages and a bartender, at home.</p>
-                    <a class="svc-more" href="../services/in-residence-services/" aria-describedby="stay-5-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.residence.t" aria-describedby="stay-5-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
               </div>
@@ -1236,7 +1247,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="move-1-t" data-i18n="v3.svc.driver">Private transportation</h3>
                     <p data-i18n="sv2.driver.p">Airport pickup and a private driver, day or night.</p>
-                    <a class="svc-more" href="../services/private-transportation/" aria-describedby="move-1-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="v3.svc.driver" aria-describedby="move-1-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.06s">
@@ -1244,7 +1255,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="move-2-t" data-i18n="v4.svc.heli">Helicopter tours &amp; trips</h3>
                     <p data-i18n="sv2.heli.p">The valley and Guatapé, seen from the air.</p>
-                    <a class="svc-more" href="../services/helicopter-tours/" aria-describedby="move-2-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="v4.svc.heli" aria-describedby="move-2-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
               </div>
@@ -1264,7 +1275,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="dine-1-t" data-i18n="v3.svc.dine">Dining</h3>
                     <p data-i18n="sv2.dine.p">The city&#x27;s best tables, reserved for you.</p>
-                    <a class="svc-more" href="../services/dining/" aria-describedby="dine-1-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="v3.svc.dine" aria-describedby="dine-1-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.06s">
@@ -1272,7 +1283,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="dine-2-t" data-i18n="v3.svc.roof">Rooftops</h3>
                     <p data-i18n="sv2.roof.p">Sunsets and cocktails above El Poblado.</p>
-                    <a class="svc-more" href="../services/rooftops/" aria-describedby="dine-2-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="v3.svc.roof" aria-describedby="dine-2-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.12s">
@@ -1280,7 +1291,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="dine-3-t" data-i18n="sv2.speak.t">Speakeasies</h3>
                     <p data-i18n="sv2.speak.p">Hidden bars and serious cocktails.</p>
-                    <a class="svc-more" href="../services/speakeasies/" aria-describedby="dine-3-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.speak.t" aria-describedby="dine-3-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.18s">
@@ -1288,7 +1299,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="dine-4-t" data-i18n="sv2.live.t">Live music</h3>
                     <p data-i18n="sv2.live.p">Jazz, salsa and live bands, a table up front.</p>
-                    <a class="svc-more" href="../services/live-music/" aria-describedby="dine-4-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.live.t" aria-describedby="dine-4-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
               </div>
@@ -1308,7 +1319,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="night-1-t" data-i18n="sv2.vip.t">VIP nightlife</h3>
                     <p data-i18n="sv2.vip.p">A reserved table at the right club. No lines.</p>
-                    <a class="svc-more" href="../services/vip-nightlife/" aria-describedby="night-1-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.vip.t" aria-describedby="night-1-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.06s">
@@ -1316,7 +1327,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="night-2-t" data-i18n="sv2.parties.t">Private parties</h3>
                     <p data-i18n="sv2.parties.p">Celebrations at your villa, planned and staffed.</p>
-                    <a class="svc-more" href="../services/private-parties/" aria-describedby="night-2-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.parties.t" aria-describedby="night-2-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.12s">
@@ -1324,7 +1335,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="night-3-t" data-i18n="sv2.rooms.t">Private party rooms</h3>
                     <p data-i18n="sv2.rooms.p">Lounges for your group alone, with bar and sound.</p>
-                    <a class="svc-more" href="../services/private-party-rooms/" aria-describedby="night-3-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.rooms.t" aria-describedby="night-3-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
               </div>
@@ -1344,7 +1355,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="fest-1-t" data-i18n="sv2.flores.t">Feria de las Flores</h3>
                     <p data-i18n="sv2.flores.p">August&#x27;s flower festival and the silleteros parade.</p>
-                    <a class="svc-more" href="../services/feria-de-las-flores/" aria-describedby="fest-1-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.flores.t" aria-describedby="fest-1-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.06s">
@@ -1352,7 +1363,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="fest-2-t" data-i18n="sv2.lights.t">Christmas lights</h3>
                     <p data-i18n="sv2.lights.p">December&#x27;s alumbrados, best seen with a driver.</p>
-                    <a class="svc-more" href="../services/christmas-lights/" aria-describedby="fest-2-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.lights.t" aria-describedby="fest-2-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.12s">
@@ -1360,7 +1371,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="fest-3-t" data-i18n="sv2.football.t">Football</h3>
                     <p data-i18n="sv2.football.p">Nacional or DIM at the Atanasio, with good seats.</p>
-                    <a class="svc-more" href="../services/football/" aria-describedby="fest-3-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.football.t" aria-describedby="fest-3-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.18s">
@@ -1368,7 +1379,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="fest-4-t" data-i18n="sv2.gourmet.t">Medellín Gourmet</h3>
                     <p data-i18n="sv2.gourmet.p">The city&#x27;s food festival, your tables booked.</p>
-                    <a class="svc-more" href="../services/medellin-gourmet/" aria-describedby="fest-4-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.gourmet.t" aria-describedby="fest-4-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
               </div>
@@ -1388,7 +1399,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="music-1-t" data-i18n="sv2.core.t">CORE Tomorrowland</h3>
                     <p data-i18n="sv2.core.p">Tomorrowland&#x27;s CORE, in Medellín. All arranged.</p>
-                    <a class="svc-more" href="../services/core-tomorrowland/" aria-describedby="music-1-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.core.t" aria-describedby="music-1-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.06s">
@@ -1396,7 +1407,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="music-2-t" data-i18n="sv2.edc.t">EDC</h3>
                     <p data-i18n="sv2.edc.p">The electronic music festival, door to door.</p>
-                    <a class="svc-more" href="../services/edc/" aria-describedby="music-2-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.edc.t" aria-describedby="music-2-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.12s">
@@ -1404,7 +1415,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="music-3-t" data-i18n="sv2.solar.t">La Solar</h3>
                     <p data-i18n="sv2.solar.p">A big night of music, tickets in hand.</p>
-                    <a class="svc-more" href="../services/la-solar/" aria-describedby="music-3-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.solar.t" aria-describedby="music-3-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.18s">
@@ -1412,7 +1423,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="music-4-t" data-i18n="sv2.ritvales.t">Ritvales</h3>
                     <p data-i18n="sv2.ritvales.p">The Ritvales festival, with a ride both ways.</p>
-                    <a class="svc-more" href="../services/ritvales/" aria-describedby="music-4-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.ritvales.t" aria-describedby="music-4-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
               </div>
@@ -1432,7 +1443,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="tours-1-t" data-i18n="v3.svc.tours">Private tours &amp; sightseeing</h3>
                     <p data-i18n="sv2.tours.p">Comuna 13, Botero and downtown, with your own guide.</p>
-                    <a class="svc-more" href="../services/private-tours/" aria-describedby="tours-1-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="v3.svc.tours" aria-describedby="tours-1-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.06s">
@@ -1440,7 +1451,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="tours-2-t" data-i18n="sv2.coffee.t">Coffee tours</h3>
                     <p data-i18n="sv2.coffee.p">A working coffee farm, from plant to cup.</p>
-                    <a class="svc-more" href="../services/coffee-tours/" aria-describedby="tours-2-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.coffee.t" aria-describedby="tours-2-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.12s">
@@ -1448,7 +1459,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="tours-3-t" data-i18n="sv2.flowers.t">Flower tours</h3>
                     <p data-i18n="sv2.flowers.p">Santa Elena&#x27;s flower farms and silleteros.</p>
-                    <a class="svc-more" href="../services/flower-tours/" aria-describedby="tours-3-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.flowers.t" aria-describedby="tours-3-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.18s">
@@ -1456,7 +1467,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="tours-4-t" data-i18n="sv2.fruit.t">Fruit tours</h3>
                     <p data-i18n="sv2.fruit.p">Tropical fruits, tasted at the market with a local.</p>
-                    <a class="svc-more" href="../services/fruit-tours/" aria-describedby="tours-4-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.fruit.t" aria-describedby="tours-4-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
               </div>
@@ -1476,7 +1487,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="out-1-t" data-i18n="sv2.para.t">Paragliding</h3>
                     <p data-i18n="sv2.para.p">Tandem flights over the valley. No experience needed.</p>
-                    <a class="svc-more" href="../services/paragliding/" aria-describedby="out-1-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.para.t" aria-describedby="out-1-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.06s">
@@ -1484,7 +1495,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="out-2-t" data-i18n="sv2.atv.t">ATVs</h3>
                     <p data-i18n="sv2.atv.p">Mountain trails on four wheels, with a guide.</p>
-                    <a class="svc-more" href="../services/atvs/" aria-describedby="out-2-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.atv.t" aria-describedby="out-2-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.12s">
@@ -1492,7 +1503,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="out-3-t" data-i18n="sv2.horse.t">Horse riding</h3>
                     <p data-i18n="sv2.horse.p">Green hills on horseback, at your pace.</p>
-                    <a class="svc-more" href="../services/horse-riding/" aria-describedby="out-3-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.horse.t" aria-describedby="out-3-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.18s">
@@ -1500,7 +1511,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="out-4-t" data-i18n="v4.svc.water">Guatapé on the water</h3>
                     <p data-i18n="sv2.water.p">Boats, jet skis and wakeboarding on the lake.</p>
-                    <a class="svc-more" href="../services/guatape-on-the-water/" aria-describedby="out-4-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="v4.svc.water" aria-describedby="out-4-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:0s">
@@ -1508,7 +1519,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="out-5-t" data-i18n="sv2.kayak.t">Kayaking</h3>
                     <p data-i18n="sv2.kayak.p">Calm water and quiet coves, by paddle.</p>
-                    <a class="svc-more" href="../services/kayaking/" aria-describedby="out-5-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.kayak.t" aria-describedby="out-5-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.06s">
@@ -1516,7 +1527,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="out-6-t" data-i18n="sv2.zip.t">Zip lining</h3>
                     <p data-i18n="sv2.zip.p">Long lines over the treetops.</p>
-                    <a class="svc-more" href="../services/zip-lining/" aria-describedby="out-6-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.zip.t" aria-describedby="out-6-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.12s">
@@ -1524,7 +1535,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="out-7-t" data-i18n="sv2.shoot.t">Shooting range</h3>
                     <p data-i18n="sv2.shoot.p">A private range, with expert instructors.</p>
-                    <a class="svc-more" href="../services/shooting-range/" aria-describedby="out-7-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.shoot.t" aria-describedby="out-7-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.18s">
@@ -1532,7 +1543,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="out-8-t" data-i18n="sv2.paint.t">Paintball</h3>
                     <p data-i18n="sv2.paint.p">A field to yourselves, gear ready.</p>
-                    <a class="svc-more" href="../services/paintball/" aria-describedby="out-8-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.paint.t" aria-describedby="out-8-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
               </div>
@@ -1552,7 +1563,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="nature-1-t" data-i18n="sv2.eco.t">Eco-tourism</h3>
                     <p data-i18n="sv2.eco.p">Cloud forests and waterfalls, with a local guide.</p>
-                    <a class="svc-more" href="../services/eco-tourism/" aria-describedby="nature-1-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.eco.t" aria-describedby="nature-1-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.06s">
@@ -1560,7 +1571,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="nature-2-t" data-i18n="sv2.birds.t">Bird watching</h3>
                     <p data-i18n="sv2.birds.p">The world&#x27;s most bird species. Out at dawn.</p>
-                    <a class="svc-more" href="../services/bird-watching/" aria-describedby="nature-2-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.birds.t" aria-describedby="nature-2-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.12s">
@@ -1568,7 +1579,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="nature-3-t" data-i18n="sv2.well.t">Wellness retreats</h3>
                     <p data-i18n="sv2.well.p">Yoga, spa and mountain views, close to the city.</p>
-                    <a class="svc-more" href="../services/wellness-retreats/" aria-describedby="nature-3-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.well.t" aria-describedby="nature-3-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card svc-card" data-rise style="--d:.18s">
@@ -1576,7 +1587,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="nature-4-t" data-i18n="sv2.lodge.t">Nature lodges</h3>
                     <p data-i18n="sv2.lodge.p">Glamping and cabins, surrounded by forest.</p>
-                    <a class="svc-more" href="../services/nature-lodges/" aria-describedby="nature-4-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="sv2.lodge.t" aria-describedby="nature-4-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
               </div>
@@ -1596,7 +1607,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="extras-1-t" data-i18n="svc.host">Bilingual host</h3>
                     <p data-i18n="sv2.host.p">One person for every request, on WhatsApp.</p>
-                    <a class="svc-more" href="../services/bilingual-host/" aria-describedby="extras-1-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="svc.host" aria-describedby="extras-1-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.06s">
@@ -1604,7 +1615,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="extras-2-t" data-i18n="v3.svc.lang">Interpreter</h3>
                     <p data-i18n="sv2.lang.p">English and Spanish, by your side.</p>
-                    <a class="svc-more" href="../services/interpreter/" aria-describedby="extras-2-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="v3.svc.lang" aria-describedby="extras-2-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.12s">
@@ -1612,7 +1623,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="extras-3-t" data-i18n="svc.shop">Personal shopper</h3>
                     <p data-i18n="sv2.shop.p">Local designers and boutiques, with an expert eye.</p>
-                    <a class="svc-more" href="../services/personal-shopper/" aria-describedby="extras-3-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="svc.shop" aria-describedby="extras-3-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
                 <article class="photo-card ask-card svc-card" data-rise style="--d:.18s">
@@ -1620,7 +1631,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                   <div class="label">
                     <h3 id="extras-4-t" data-i18n="v3.svc.more">Anything else</h3>
                     <p data-i18n="sv2.more.p">Not on the list? Ask. We&#x27;ll book it.</p>
-                    <a class="svc-more" href="../services/anything-else/" aria-describedby="extras-4-t"><span data-i18n="sv2.more">See more</span><span class="arrow-glyph" aria-hidden="true"></span></a>
+                    <a class="svc-more" href="#brief" data-exp="v3.svc.more" aria-describedby="extras-4-t"><span data-i18n="xp.reserve">Reserve</span><span class="arrow-glyph" aria-hidden="true"></span></a>
                   </div>
                 </article>
               </div>
@@ -1765,7 +1776,11 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                 <label class="field"><span data-i18n="v2.form.departure">Departure</span><input name="departure" type="date"></label>
                 <div class="field"><span id="guests-label" data-i18n="form.guests">Guests</span><div class="stepper"><button type="button" data-step="-1" aria-label="Fewer guests" data-i18n-aria="v2.form.fewer">&minus;</button><input id="plan-guests" name="guests" type="number" min="1" max="40" value="2" inputmode="numeric" aria-labelledby="guests-label"><button type="button" data-step="1" aria-label="More guests" data-i18n-aria="v2.form.more">+</button></div></div>
               </div>
-              <label class="field"><span data-i18n="form.name">Name</span><input name="name" type="text" autocomplete="name"></label>
+              <div class="field-row">
+                <label class="field"><span data-i18n="form.name">Name</span><input name="name" type="text" autocomplete="name"></label>
+                <label class="field"><span data-i18n="form.contact">Email or WhatsApp</span><input name="contact" type="text" autocomplete="email" spellcheck="false"></label>
+              </div>
+              <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
               <fieldset data-chip-group="reply">
                 <legend data-i18n="brief.q3">How should we reply?</legend>
                 <div class="chips">
@@ -1779,6 +1794,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                 <a class="send send-wa" data-wa="wa.hello" data-wa-send href="https://wa.me/573232098713?text=Hello.%20I%20would%20like%20to%20plan%20a%20stay%20in%20Medell%C3%ADn." data-i18n="v2.form.sendwa">Send on WhatsApp</a>
                 <button class="send" type="submit" data-i18n="v2.form.sendmail">Send by email</button>
               </div>
+              <p class="form-status" role="status" aria-live="polite" hidden></p>
             </form>
           </div>
         </div>
@@ -1793,7 +1809,6 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
           <a class="footer-logo" href="../" aria-label="LuxeHost Experience"><svg class="logo" aria-hidden="true" focusable="false"><use href="#lx-logo"/></svg></a>
           <p class="tagline" data-i18n="foot.tag">Private hosting in Medellín.</p>
           <div class="socials">
-            <a href="../x.html" aria-label="X" data-i18n-aria="soc.x"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 10.3 22.4 2h-1.8l-6.7 7.2L8.4 2H2l8.1 11.2L2 22h1.8l7.1-7.6L15.6 22H22l-7.3-11.7Zm-2.5 2.7-.8-1.1L4.6 3.3h2.8l5.3 7 .8 1.1 6.9 9.2h-2.8l-5.4-7.6Z"/></svg></a>
             <a href="https://www.instagram.com/luxehost.experience/" aria-label="Instagram" data-i18n-aria="soc.ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor" stroke="none"/></svg></a>
             <a href="mailto:luxehostcolombia@gmail.com" aria-label="Email" data-i18n-aria="soc.mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
           </div>
@@ -1814,16 +1829,8 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
             <li><a href="../services/" data-i18n="foot.services">Services</a></li>
             <li><a href="../experiences/" data-i18n="nav.exp">Experiences</a></li>
             <li><a href="../services/#extras" data-i18n="foot.concierge">Concierge</a></li>
-            <li><a href="../blog.html" data-i18n="foot.blog">Blog</a></li>
+            <li><a href="../#blog" data-i18n="foot.blog">Blog</a></li>
             <li><a href="#contact" data-i18n="foot.contact">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col footer-legal">
-          <h3 data-i18n="foot.legal">Legal</h3>
-          <ul>
-            <li><a href="../terms.html" data-i18n="foot.terms">Terms</a></li>
-            <li><a href="../privacy.html" data-i18n="foot.privacy">Privacy policy</a></li>
-            <li><a href="../cookies.html" data-i18n="foot.cookies">Cookies</a></li>
           </ul>
         </div>
       </div>
@@ -2097,6 +2104,13 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
       "v4.svc.heli": "Helicopter tours & trips",
       "v4.svc.water": "Guatapé on the water",
       "v4.xp.prefill": "I'm interested in:",
+      "xp.reserve": "Reserve",
+      "form.contact": "Email or WhatsApp",
+      "form.needcontact": "Add your email or WhatsApp so we can reply.",
+      "form.sending": "Sending…",
+      "form.sent": "Sent. We reply the same day.",
+      "form.failed": "It didn't go through. Send it on WhatsApp, or write to luxehostcolombia@gmail.com.",
+      "form.legal": "By sending, you accept our <a href=\"../\">privacy policy</a>.",
       "wa.hello": "Hello. I would like to plan a stay in Medellín."
     },
     es: {
@@ -2351,6 +2365,13 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
       "v4.svc.heli": "Tours y viajes en helicóptero",
       "v4.svc.water": "Guatapé en el agua",
       "v4.xp.prefill": "Me interesa:",
+      "xp.reserve": "Reservar",
+      "form.contact": "Correo o WhatsApp",
+      "form.needcontact": "Agrega tu correo o WhatsApp para poder responderte.",
+      "form.sending": "Enviando…",
+      "form.sent": "Enviado. Te respondemos el mismo día.",
+      "form.failed": "No se pudo enviar. Envíalo por WhatsApp o escríbenos a luxehostcolombia@gmail.com.",
+      "form.legal": "Al enviar, aceptas nuestra <a href=\"../\">política de privacidad</a>.",
       "wa.hello": "Hola. Quiero planear una estancia en Medellín."
     }
   };
@@ -2453,6 +2474,14 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
       });
     });
   });
+  // Requests go to FormSubmit, which emails them to us. The visitor's mail app is only the fallback.
+  var MAIL_API = "https://formsubmit.co/ajax/luxehostcolombia@gmail.com";
+  function sendMail(fields, done) {
+    if (!window.fetch) { done(false); return; }
+    fetch(MAIL_API, { method: "POST", credentials: "omit", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(fields) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { done(r.ok && String(j.success) === "true"); }); })
+      .catch(function () { done(false); });
+  }
   var planForm = document.getElementById("plan-form");
   function cleanLabel(text) { return text.trim().replace(/^¿/, "").replace(/[?:]\s*$/, ""); }
   function niceDate(value) {
@@ -2485,7 +2514,33 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
   if (planForm) {
     planForm.addEventListener("submit", function (event) {
       event.preventDefault();
-      window.location.href = "mailto:luxehostcolombia@gmail.com?subject=" + encodeURIComponent(pack()["v2.mail.subject"]) + "&body=" + encodeURIComponent(formLines(planForm).join("\n"));
+      var L = pack();
+      var status = planForm.querySelector(".form-status");
+      var contact = planForm.querySelector('[name="contact"]');
+      var honey = planForm.querySelector('[name="_honey"]');
+      var btn = planForm.querySelector('button[type="submit"]');
+      function say(text) { if (status) { status.textContent = text; status.hidden = false; } }
+      if (contact && !contact.value.trim()) { say(L["form.needcontact"]); contact.focus(); return; }
+      if (honey && honey.value) return;
+      var lines = formLines(planForm);
+      var who = contact ? contact.value.trim() : "";
+      var name = planForm.querySelector('[name="name"]');
+      var fields = {
+        _subject: L["v2.mail.subject"] + (name && name.value.trim() ? " · " + name.value.trim() : ""),
+        _template: "table",
+        _captcha: "false",
+        Request: lines.join("\n"),
+        Page: window.location.href.split("#")[0],
+        Language: document.documentElement.lang || "en"
+      };
+      if (who.indexOf("@") > 0) fields._replyto = who;
+      if (btn) btn.disabled = true;
+      say(L["form.sending"]);
+      sendMail(fields, function (ok) {
+        if (btn) btn.disabled = false;
+        say(ok ? L["form.sent"] : L["form.failed"]);
+        if (!ok) window.location.href = "mailto:luxehostcolombia@gmail.com?subject=" + encodeURIComponent(L["v2.mail.subject"]) + "&body=" + encodeURIComponent(lines.join("\n"));
+      });
     });
     var waSend = planForm.querySelector("[data-wa-send]");
     if (waSend) waSend.addEventListener("click", function (event) {
@@ -2527,11 +2582,19 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
     var L = pack();
     var name = subForm.querySelector('[name="sub-name"]');
     var email = subForm.querySelector('[name="sub-email"]');
+    var honey = subForm.querySelector('[name="_honey"]');
     if (!email.value.trim() || !email.checkValidity()) { email.reportValidity(); email.focus(); return; }
+    if (honey && honey.value) return;
     var body = L["v2.sub.mailbody"] + "\n\n" + (name.value.trim() ? L["form.name"] + ": " + name.value.trim() + "\n" : "") + L["form.email"] + ": " + email.value.trim();
     var done = subForm.querySelector(".sub-done");
-    if (done) done.hidden = false;
-    window.location.href = "mailto:luxehostcolombia@gmail.com?subject=" + encodeURIComponent(L["v2.sub.subject"]) + "&body=" + encodeURIComponent(body);
+    var btn = subForm.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+    sendMail({ _subject: L["v2.sub.subject"], _template: "table", _captcha: "false", _replyto: email.value.trim(), Request: body, Page: window.location.href.split("#")[0] }, function (ok) {
+      if (btn) btn.disabled = false;
+      if (done) { done.textContent = ok ? L["v2.sub.done"] : L["form.failed"]; done.hidden = false; }
+      if (ok) subForm.reset();
+      else window.location.href = "mailto:luxehostcolombia@gmail.com?subject=" + encodeURIComponent(L["v2.sub.subject"]) + "&body=" + encodeURIComponent(body);
+    });
   });
   var floatBtn = document.querySelector(".wa-float");
   var footer = document.querySelector(".site-footer");

@@ -8,8 +8,12 @@
   <meta property="og:title" content="Experiences | LuxeHost Experience">
   <meta property="og:description" content="Signature experiences in Medellín: VIP nights, paragliding, home cooking, pool brunch, city lights and tailor-made plans, arranged by one host.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://andrespovedah1-code.github.io/luxehost/media/hero/xp-hero-1920.webp">
   <meta property="og:url" content="https://andrespovedah1-code.github.io/luxehost/experiences/">
+  <meta property="og:image" content="https://andrespovedah1-code.github.io/luxehost/media/og/og-experiences.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="LuxeHost Experience">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://andrespovedah1-code.github.io/luxehost/experiences/">
   <meta property="og:locale" content="en">
   <meta name="theme-color" content="#0B0B0B">
@@ -1045,6 +1049,13 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
   .xp-row { --card: min(72vw, 260px); }
   .consult { padding: 34px 21px; }
 }
+
+/* Form delivery: status and privacy lines under the buttons */
+.form-status { margin-top: 13px; color: var(--oro-claro); font-size: 15px; line-height: 1.5; }
+.form-legal { margin-top: 13px; color: var(--plata); font-size: 14px; line-height: 1.5; }
+.form-legal a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.form-legal a:hover { color: var(--hueso); }
+.plan-form .send[disabled], .subscribe .send[disabled] { opacity: .6; pointer-events: none; }
 </style>
 </head>
 <body id="top">
@@ -1316,7 +1327,11 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                 <label class="field"><span data-i18n="v2.form.departure">Departure</span><input name="departure" type="date"></label>
                 <div class="field"><span id="guests-label" data-i18n="form.guests">Guests</span><div class="stepper"><button type="button" data-step="-1" aria-label="Fewer guests" data-i18n-aria="v2.form.fewer">&minus;</button><input id="plan-guests" name="guests" type="number" min="1" max="40" value="2" inputmode="numeric" aria-labelledby="guests-label"><button type="button" data-step="1" aria-label="More guests" data-i18n-aria="v2.form.more">+</button></div></div>
               </div>
-              <label class="field"><span data-i18n="form.name">Name</span><input name="name" type="text" autocomplete="name"></label>
+              <div class="field-row">
+                <label class="field"><span data-i18n="form.name">Name</span><input name="name" type="text" autocomplete="name"></label>
+                <label class="field"><span data-i18n="form.contact">Email or WhatsApp</span><input name="contact" type="text" autocomplete="email" spellcheck="false"></label>
+              </div>
+              <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
               <fieldset data-chip-group="reply">
                 <legend data-i18n="brief.q3">How should we reply?</legend>
                 <div class="chips">
@@ -1330,6 +1345,7 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
                 <a class="send send-wa" data-wa="wa.hello" data-wa-send href="https://wa.me/573232098713?text=Hello.%20I%20would%20like%20to%20plan%20a%20stay%20in%20Medell%C3%ADn." data-i18n="v2.form.sendwa">Send on WhatsApp</a>
                 <button class="send" type="submit" data-i18n="v2.form.sendmail">Send by email</button>
               </div>
+              <p class="form-status" role="status" aria-live="polite" hidden></p>
             </form>
           </div>
         </div>
@@ -1344,7 +1360,6 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
           <a class="footer-logo" href="../" aria-label="LuxeHost Experience"><svg class="logo" aria-hidden="true" focusable="false"><use href="#lx-logo"/></svg></a>
           <p class="tagline" data-i18n="foot.tag">Private hosting in Medellín.</p>
           <div class="socials">
-            <a href="../x.html" aria-label="X" data-i18n-aria="soc.x"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.7 10.3 22.4 2h-1.8l-6.7 7.2L8.4 2H2l8.1 11.2L2 22h1.8l7.1-7.6L15.6 22H22l-7.3-11.7Zm-2.5 2.7-.8-1.1L4.6 3.3h2.8l5.3 7 .8 1.1 6.9 9.2h-2.8l-5.4-7.6Z"/></svg></a>
             <a href="https://www.instagram.com/luxehost.experience/" aria-label="Instagram" data-i18n-aria="soc.ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor" stroke="none"/></svg></a>
             <a href="mailto:luxehostcolombia@gmail.com" aria-label="Email" data-i18n-aria="soc.mail"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
           </div>
@@ -1365,16 +1380,8 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
             <li><a href="../services/" data-i18n="foot.services">Services</a></li>
             <li><a href="../experiences/" data-i18n="nav.exp">Experiences</a></li>
             <li><a href="../services/#extras" data-i18n="foot.concierge">Concierge</a></li>
-            <li><a href="../blog.html" data-i18n="foot.blog">Blog</a></li>
+            <li><a href="../#blog" data-i18n="foot.blog">Blog</a></li>
             <li><a href="#contact" data-i18n="foot.contact">Contact</a></li>
-          </ul>
-        </div>
-        <div class="footer-col footer-legal">
-          <h3 data-i18n="foot.legal">Legal</h3>
-          <ul>
-            <li><a href="../terms.html" data-i18n="foot.terms">Terms</a></li>
-            <li><a href="../privacy.html" data-i18n="foot.privacy">Privacy policy</a></li>
-            <li><a href="../cookies.html" data-i18n="foot.cookies">Cookies</a></li>
           </ul>
         </div>
       </div>
@@ -1521,6 +1528,12 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
       "v4.xp.7d": "Thursday night",
       "v4.xp.7t": "Flamenco Thursday Night",
       "v4.xp.prefill": "I'm interested in:",
+      "form.contact": "Email or WhatsApp",
+      "form.needcontact": "Add your email or WhatsApp so we can reply.",
+      "form.sending": "Sending…",
+      "form.sent": "Sent. We reply the same day.",
+      "form.failed": "It didn't go through. Send it on WhatsApp, or write to luxehostcolombia@gmail.com.",
+      "form.legal": "By sending, you accept our <a href=\"../\">privacy policy</a>.",
       "wa.hello": "Hello. I would like to plan a stay in Medellín.",
       "xp.1k": "Dinner · Drinks · Provenza's best clubs",
       "xp.1n": "VIP Pub Crawl",
@@ -1675,6 +1688,12 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
       "v4.xp.7d": "Jueves en la noche",
       "v4.xp.7t": "Jueves de flamenco",
       "v4.xp.prefill": "Me interesa:",
+      "form.contact": "Correo o WhatsApp",
+      "form.needcontact": "Agrega tu correo o WhatsApp para poder responderte.",
+      "form.sending": "Enviando…",
+      "form.sent": "Enviado. Te respondemos el mismo día.",
+      "form.failed": "No se pudo enviar. Envíalo por WhatsApp o escríbenos a luxehostcolombia@gmail.com.",
+      "form.legal": "Al enviar, aceptas nuestra <a href=\"../\">política de privacidad</a>.",
       "wa.hello": "Hola. Quiero planear una estancia en Medellín.",
       "xp.1k": "Cena · Cócteles · Los mejores clubes de Provenza",
       "xp.1n": "VIP Pub Crawl",
@@ -1804,6 +1823,14 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
       });
     });
   });
+  // Requests go to FormSubmit, which emails them to us. The visitor's mail app is only the fallback.
+  var MAIL_API = "https://formsubmit.co/ajax/luxehostcolombia@gmail.com";
+  function sendMail(fields, done) {
+    if (!window.fetch) { done(false); return; }
+    fetch(MAIL_API, { method: "POST", credentials: "omit", headers: { "Content-Type": "application/json", "Accept": "application/json" }, body: JSON.stringify(fields) })
+      .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { done(r.ok && String(j.success) === "true"); }); })
+      .catch(function () { done(false); });
+  }
   var planForm = document.getElementById("plan-form");
   function cleanLabel(text) { return text.trim().replace(/^¿/, "").replace(/[?:]\s*$/, ""); }
   function niceDate(value) {
@@ -1836,7 +1863,33 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
   if (planForm) {
     planForm.addEventListener("submit", function (event) {
       event.preventDefault();
-      window.location.href = "mailto:luxehostcolombia@gmail.com?subject=" + encodeURIComponent(pack()["v2.mail.subject"]) + "&body=" + encodeURIComponent(formLines(planForm).join("\n"));
+      var L = pack();
+      var status = planForm.querySelector(".form-status");
+      var contact = planForm.querySelector('[name="contact"]');
+      var honey = planForm.querySelector('[name="_honey"]');
+      var btn = planForm.querySelector('button[type="submit"]');
+      function say(text) { if (status) { status.textContent = text; status.hidden = false; } }
+      if (contact && !contact.value.trim()) { say(L["form.needcontact"]); contact.focus(); return; }
+      if (honey && honey.value) return;
+      var lines = formLines(planForm);
+      var who = contact ? contact.value.trim() : "";
+      var name = planForm.querySelector('[name="name"]');
+      var fields = {
+        _subject: L["v2.mail.subject"] + (name && name.value.trim() ? " · " + name.value.trim() : ""),
+        _template: "table",
+        _captcha: "false",
+        Request: lines.join("\n"),
+        Page: window.location.href.split("#")[0],
+        Language: document.documentElement.lang || "en"
+      };
+      if (who.indexOf("@") > 0) fields._replyto = who;
+      if (btn) btn.disabled = true;
+      say(L["form.sending"]);
+      sendMail(fields, function (ok) {
+        if (btn) btn.disabled = false;
+        say(ok ? L["form.sent"] : L["form.failed"]);
+        if (!ok) window.location.href = "mailto:luxehostcolombia@gmail.com?subject=" + encodeURIComponent(L["v2.mail.subject"]) + "&body=" + encodeURIComponent(lines.join("\n"));
+      });
     });
     var waSend = planForm.querySelector("[data-wa-send]");
     if (waSend) waSend.addEventListener("click", function (event) {
@@ -1878,11 +1931,19 @@ html { scroll-padding-top: calc(var(--bar) + 34px); }
     var L = pack();
     var name = subForm.querySelector('[name="sub-name"]');
     var email = subForm.querySelector('[name="sub-email"]');
+    var honey = subForm.querySelector('[name="_honey"]');
     if (!email.value.trim() || !email.checkValidity()) { email.reportValidity(); email.focus(); return; }
+    if (honey && honey.value) return;
     var body = L["v2.sub.mailbody"] + "\n\n" + (name.value.trim() ? L["form.name"] + ": " + name.value.trim() + "\n" : "") + L["form.email"] + ": " + email.value.trim();
     var done = subForm.querySelector(".sub-done");
-    if (done) done.hidden = false;
-    window.location.href = "mailto:luxehostcolombia@gmail.com?subject=" + encodeURIComponent(L["v2.sub.subject"]) + "&body=" + encodeURIComponent(body);
+    var btn = subForm.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+    sendMail({ _subject: L["v2.sub.subject"], _template: "table", _captcha: "false", _replyto: email.value.trim(), Request: body, Page: window.location.href.split("#")[0] }, function (ok) {
+      if (btn) btn.disabled = false;
+      if (done) { done.textContent = ok ? L["v2.sub.done"] : L["form.failed"]; done.hidden = false; }
+      if (ok) subForm.reset();
+      else window.location.href = "mailto:luxehostcolombia@gmail.com?subject=" + encodeURIComponent(L["v2.sub.subject"]) + "&body=" + encodeURIComponent(body);
+    });
   });
   var floatBtn = document.querySelector(".wa-float");
   var footer = document.querySelector(".site-footer");

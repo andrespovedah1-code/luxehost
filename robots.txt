@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andrespovedah1-code.github.io/luxehost/sitemap.xml
